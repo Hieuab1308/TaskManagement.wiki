@@ -64,6 +64,8 @@ Schema::create('tasks', function (Blueprint $table) {
 - Model liên kết với database như thế nào?
 > Laravel dùng Eloquent ORM để ánh xạ model ↔ bảng trong database. Ví dụ, model Task sẽ mặc định làm việc với bảng tasks.
 ### 6: Ảnh minh họa
+![Bảng Task](https://github.com/Hieuab1308/TaskManagement/blob/main/image/Screenshot%202025-09-12%20071728.png)
+![Bảng database](https://github.com/Hieuab1308/TaskManagement/blob/main/image/Screenshot%202025-09-12%20071813.png)
 ## User Story 9: ORM
 ### 1: ORM là gì?
 - ORM viết tắt của Object-Relational Mapping (Ánh xạ Đối tượng – Quan hệ).
@@ -182,3 +184,6 @@ public function destroy(Task $task)
 - Thao tác Delete trong Laravel thực hiện ở đâu?
 > Xoá bản ghi thường viết trong hàm destroy($id) của Controller, dùng $model->delete().
 ### 4: Ảnh minh Họa
+![Sửa](https://github.com/Hieuab1308/TaskManagement/blob/main/image/Screenshot%202025-09-12%20073728.png)
+![Xóa](https://github.com/Hieuab1308/TaskManagement/blob/main/image/Screenshot%202025-09-12%20073741.png)
+![Thêm](https://github.com/Hieuab1308/TaskManagement/blob/main/image/Screenshot%202025-09-12%20073756.png)
