@@ -113,6 +113,8 @@ Giải thích
 > ORM (Object-Relational Mapping) là kỹ thuật ánh xạ giữa class trong code và bảng trong database, giúp lập trình viên thao tác dữ liệu bằng object thay vì viết SQL thủ công.
 - ORM trong Laravel gọi là gì?
 > Laravel sử dụng Eloquent ORM. Đây là ORM mặc định giúp kết nối model với database.
+### 4: Review
+![Bảng database](https://github.com/Hieuab1308/TaskManagement/blob/main/image/Screenshot%202025-09-12%20071813.png)
 ## User Story 10: CRUD
 ### 1: CRUD là gì?
 Trong Coursera PHP (và lập trình web nói chung), CRUD là một thuật ngữ rất quan trọng. CRUD là viết tắt của:
