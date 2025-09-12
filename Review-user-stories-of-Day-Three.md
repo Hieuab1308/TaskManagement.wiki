@@ -71,6 +71,20 @@ Schema::create('tasks', function (Blueprint $table) {
 - ORM viết tắt của Object-Relational Mapping (Ánh xạ Đối tượng – Quan hệ).
 - Đây là kỹ thuật giúp bạn làm việc với cơ sở dữ liệu bằng đối tượng trong ngôn ngữ lập trình, thay vì phải viết trực tiếp câu lệnh SQL.
 - ORM sẽ tự động chuyển đổi dữ liệu giữa database (bảng, cột, hàng) ↔ object (class, thuộc tính, phương thức).
+
+| Lệnh | Chức năng |
+|------|-----------|
+| `php artisan make:migration create_tasks_table` | Tạo file migration mới |
+| `php artisan migrate` | Chạy tất cả migration chưa chạy (tạo bảng) |
+| `php artisan migrate:rollback` | Quay lại migration trước đó |
+| `php artisan migrate:reset` | Quay lại tất cả migration (xóa bảng) |
+| `php artisan migrate:fresh` | Xóa tất cả bảng rồi chạy lại migration |
+| `php artisan migrate:fresh --seed` | Xóa bảng, chạy lại migration, sau đó seed dữ liệu |
+| `php artisan migrate:refresh` | Rollback hết migration rồi chạy lại |
+| `php artisan migrate:refresh --seed` | Rollback + migrate lại + seed dữ liệu |
+
+---
+
 ### 2 Code trong dự án
 ``` php
 class Task extends Model
