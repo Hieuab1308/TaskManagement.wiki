@@ -10,11 +10,6 @@
  - Cập nhật dữ liệu (update).
  - Xóa dữ liệu (delete).
 ### 2: Code mẫu trong dự án
-- Khai báo Route:
-``` php
-Route::resource('tasks', TaskController::Class);
-```
-- Route trên có mục đích là: Tự động tạo ra nhóm route request tương ứng với CRUD
 Đây là code Model trong bảng "Task"
 ``` php
 class Task extends Model
@@ -128,6 +123,11 @@ Trong Coursera PHP (và lập trình web nói chung), CRUD là một thuật ng�
 - U – Update: Cập nhật dữ liệu đã có (ví dụ: sửa thông tin tài khoản).
 - D – Delete: Xoá dữ liệu (ví dụ: xoá một bài viết hoặc tài khoản).
 ### 2: Code trong dự án
+- Khai báo Route:
+``` php
+Route::resource('tasks', TaskController::Class);
+```
+- Route trên có mục đích là: Tự động tạo ra nhóm route request tương ứng với CRUD
 - C – Create
 ``` php
  Task::create([
