@@ -9,7 +9,12 @@
  - Lấy dữ liệu ra (select).
  - Cập nhật dữ liệu (update).
  - Xóa dữ liệu (delete).
-### 2: Code mẫu trong dự án 
+### 2: Code mẫu trong dự án
+- Khai báo Route:
+``` php
+Route::resource('tasks', TaskController::Class);
+```
+- Route trên có mục đích là: Tự động tạo ra nhóm route request tương ứng với CRUD
 Đây là code Model trong bảng "Task"
 ``` php
 class Task extends Model
