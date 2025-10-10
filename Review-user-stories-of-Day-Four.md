@@ -31,9 +31,11 @@ Route::middleware(['auth'])->group(function () {
     Route::get('/calendar', [CalendarController::class, 'index'])->name('calendar');
 ```
 ### 3: Demo
-- khi chạy trên máy gọi http://127.0.0.1:8000/dashboard chạy ra sản phẩm
+- khi chạy trên máy gọi "/dashboard" chạy ra sản phẩm
+
 ![alt](https://github.com/Hieuab1308/TaskManagement/blob/main/image/Screenshot%202025-10-10%20073550.png)
 - khi test trên postman thì ta thấy nó trả về 200 ok nhưng do vấn đề đăng nhập lên không thể in ra các dữ liệu đã thêm
+
 ![alt](https://github.com/Hieuab1308/TaskManagement/blob/main/image/Screenshot%202025-10-10%20073708.png)
 ## User story 15: Restful API (post)
 ### 1: Miêu tả
