@@ -1,7 +1,7 @@
 # Sprint Review
 * Review user stories of Day Three
 ## User Story 8: Model
-### 1: Model là gì trong Cousera??
+### 1: Model là gì??
 - Model (trong PHP/Laravel, hay mô hình MVC) là lớp (class) đại diện cho dữ liệu và logic xử lý dữ liệu.
 - Nó gắn liền với một bảng trong database.
 - Model cho phép bạn:
@@ -37,7 +37,7 @@ Task::create([
    'completed' => false,
 ]);
 ```
-### 3 Database là gì trong Cousera?
+### 3 Database là gì?
 - Database (cơ sở dữ liệu) là nơi lưu trữ thông tin một cách có tổ chức.
 - Trong PHP (Laravel), database thường là MySQL, PostgreSQL, SQLite, SQL Server.
 - Dữ liệu được lưu trong bảng (tables), mỗi bảng có:
