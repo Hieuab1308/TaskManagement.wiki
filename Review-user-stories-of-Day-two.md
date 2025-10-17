@@ -11,7 +11,7 @@ Trong Backend development, **Route** được hiểu là "tuyến đường" án
 
 ---
 
-### 2. Code Route trong bài tập giữa kỳ
+### 2. Code Route của project
 
 Đây là đoạn code sử dụng trong hệ thống **xác thực người dùng**:
 
