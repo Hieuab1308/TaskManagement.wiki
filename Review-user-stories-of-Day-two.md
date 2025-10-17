@@ -1,11 +1,11 @@
 # Sprint Review
 * Review user stories of Day two
 ## User Story 5: Route
-### 1. Route là gì trong Coursera?
+### 1. Route là gì?
 
-Trong các khóa học web development trên **Coursera**, **Route** được hiểu là "tuyến đường" ánh xạ từ URL mà người dùng truy cập đến **logic xử lý** trong ứng dụng.  
+Trong Backend development, **Route** được hiểu là "tuyến đường" ánh xạ từ URL mà người dùng truy cập đến **logic xử lý** trong ứng dụng.  
 
-- Trong Coursera (hoặc các khóa học về web dev), Route thường được định nghĩa là "con đường" (địa chỉ URL) để người dùng truy cập vào một chức năng hoặc tài nguyên cụ thể trong ứng dụng web.
+- Route thường được định nghĩa là "con đường" (địa chỉ URL) để người dùng truy cập vào một chức năng hoặc tài nguyên cụ thể trong ứng dụng web.
 - Khi người dùng gõ vào URL hoặc bấm một liên kết, Route sẽ ánh xạ (map) URL đó đến một controller hoặc hàm xử lý tương ứng trong backend.
 - Trong PHP (Laravel), Route là một phần quan trọng để kết nối request từ client → logic xử lý → trả response. 
 
@@ -83,8 +83,8 @@ Route::middleware('auth')->group(function () {
 > password.reset (GET): hiển thị form nhập mật khẩu mới khi có token hợp lệ.<br>
 > password.store (POST): xử lý lưu mật khẩu mới vào hệ thống.
 ## User Story 6: Controllers
-### 1. Controllers là gì trong Cousera?
-Trong Laravel (và các khóa học Coursera về PHP/Laravel), Controller là một lớp (class) PHP có nhiệm vụ:
+### 1. Controllers là gì?
+Trong Laravel (PHP/Laravel), Controller là một lớp (class) PHP có nhiệm vụ:
 - Đóng vai trò “người trung gian” giữa Route và Model/View.
 - Khi người dùng gửi request đến một Route, route đó sẽ gọi Controller để xử lý logic (lấy dữ liệu, kiểm tra điều kiện, gọi model, trả về view hoặc JSON).
 - Controller giúp tách biệt logic xử lý khỏi file route → làm code gọn gàng, dễ bảo trì.
@@ -144,13 +144,13 @@ $recentTasks = Task::latest()->take(5)->get();
 - Lợi ích của việc dùng Controller thay vì viết trực tiếp trong Route là gì?
 > Controller giúp code gọn gàng, dễ bảo trì, dễ kiểm thử và tái sử dụng.
 ## User Story 7: Views
-### 1. Views là gì trong Cousera?
+### 1. Views là gì?
 - Trong Laravel, View là phần giao diện (UI) hiển thị cho người dùng
 - View thường được viết bằng Blade Template (.blade.php), cho phép nhúng PHP trực tiếp trong HTML.
 - Nó nhận dữ liệu từ Controller, rồi render ra nội dung trình duyệt.
-- Trong Coursera, khi học về Laravel MVC (Model – View – Controller), View được ví như “màn hình” mà người dùng thấy, còn Model xử lý dữ liệu và Controller làm cầu nối.
+- Khi học về Laravel MVC (Model – View – Controller), View được ví như “màn hình” mà người dùng thấy, còn Model xử lý dữ liệu và Controller làm cầu nối.
 ### 2. Code cụ thể của Views trong dự án
-Ví dụ view bạn gửi để hiển thị Dashboard quản lý công việc:
+Ví dụ view để hiển thị Dashboard quản lý công việc:
 ``` php
 <x-app-layout>
     <div class="p-6 space-y-6">
